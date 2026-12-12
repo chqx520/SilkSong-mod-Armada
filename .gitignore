@@ -1,0 +1,11 @@
+*.zip
+*.exe
+*.dll
+!dist/BeastflyPractice.dll
+*.tmp.cs
+.local-gh/
+LayoutProbe.cs
+probe.ps1
+第一版制作记录.md
+第二版制作记录.md
+版本记录.md
